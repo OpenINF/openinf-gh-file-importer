@@ -9,6 +9,6 @@
   "author": "The OpenINF Authors",
   "devDependencies": {
     "@types/node": "20.x.x",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
